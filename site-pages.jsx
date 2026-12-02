@@ -538,7 +538,7 @@ function PublicationsPage({ c }) {
                 </span>
                 <div>
                   <div style={{ fontSize: 18, marginBottom: 4, letterSpacing: '-0.015em',
-                    lineHeight: 1.4 }}>{p.title}</div>
+                    lineHeight: 1.4 }}>{p.url ? <a href={p.url} target="_blank" rel="noopener noreferrer" className="link-underline" style={{ color: T.blue }}>{p.title} <span style={{ fontSize: 14 }}>↗</span></a> : p.title}</div>
                   <div style={{ fontSize: 14, color: T.ink50 }}>
                     {p.authors}{p.date ? ` · ${p.date}` : ''}
                   </div>
