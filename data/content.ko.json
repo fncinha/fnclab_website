@@ -391,6 +391,16 @@
   "publications": [
     {
       "year": "2026",
+      "date": "2026.11",
+      "type": "학술지",
+      "title": "Hybrid Blade Parameterization for Surrogate-Based Multi-Objective Optimization of an Axial Ring Fan",
+      "venue": "Applied Sciences, 16(23), 11670",
+      "authors": "염태영, 이승배",
+      "url": "https://www.mdpi.com/2076-3417/16/23/11670",
+      "doi": "10.3390/app162311670"
+    },
+    {
+      "year": "2026",
       "type": "저서",
       "title": "건설기계공학개론 (eBook)",
       "venue": "집필 (ISBN 979-11-92979-26-7)",

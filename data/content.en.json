@@ -391,6 +391,16 @@
   "publications": [
     {
       "year": "2026",
+      "date": "2026.11",
+      "type": "Journal",
+      "title": "Hybrid Blade Parameterization for Surrogate-Based Multi-Objective Optimization of an Axial Ring Fan",
+      "venue": "Applied Sciences, 16(23), 11670",
+      "authors": "T. Yeom, S. Lee",
+      "url": "https://www.mdpi.com/2076-3417/16/23/11670",
+      "doi": "10.3390/app162311670"
+    },
+    {
+      "year": "2026",
       "type": "Book",
       "title": "Introduction to Construction Machinery Engineering (eBook)",
       "venue": "Authored (ISBN 979-11-92979-26-7)",
